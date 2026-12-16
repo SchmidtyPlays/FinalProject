@@ -44,7 +44,7 @@ main {
   backdrop-filter: blur(4px);
   border-radius: 20px;
   height: 55vh;
-  min-height: 500px;
+  min-height: 550px;
   width: 75vw;
   min-width: 800px;
   position: absolute;
