@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Project Planner</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <div id="cursor"></div>
+    <canvas id="grid"></canvas>
+
+    <main>
+        <nav>
+            <a href="index.html" class="padding-left" id="home-button">Home</a>
+            <a href="#" class="padding-right" id="calc-button">you are here -&gt; Calculation</a>
+        </nav>
+
+        <div class="padding-left padding-right">
+            <h1>Project Planner!</h1>
+
+            <p>Have a lot of projects and don't know how to distribute your time evenly? Look no further!</p>
+
+            <label for="project-number">How many projects do you have to get done?</label>
+            <input type="number" placeholder="Ex: 3" id="project-number">
+            
+            <hr>
+
+            <label for="project-date">When is your deadline? (11:59pm)</label>
+            <input type="date" id="project-date">
+
+            <hr>
+
+            <label for="sleep-number">How many hours of sleep do you want per day?</label>
+            <input type="number" value="8" id="sleep-number">
+
+            <hr>
+
+            <label for="project-number">How many non-allotted hours do you want per day?</label>
+            <input type="number" value="2" id="non-allotted-number">
+
+            <hr>
+
+            <p id="response"></p>
+            <button onclick="calculate()">Calculate</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Payton Schmidt</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/calc.js"></script>
+</body>
+</html>
