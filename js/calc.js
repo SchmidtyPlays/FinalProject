@@ -1,15 +1,19 @@
+const button = document.getElementById("calculate");
+
 function calculate() {
-    const projects = document.getElementById("project-number").valueAsNumber;
+    const projects = document.getElementById("project-number").value;
     const deadline = document.getElementById("project-date").value;
-    const sleep = document.getElementById("sleep-number").valueAsNumber;
-    const nonAllotted = document.getElementById("non-allotted-number").valueAsNumber;
+    const sleep = document.getElementById("sleep-number").value;
+    const nonAllotted = document.getElementById("non-allotted-number").value;
 
     if (projects == "" || deadline == "" || sleep == "" || nonAllotted == "") {
         error("Please input all required data.");
-    } else if (sleep < 0 || nonAllotted < 0) {
+    } else if (Number(sleep) < 0 || Number(nonAllotted) < 0) {
         error("Woah, woah, woah! Slow down there buster. You think we've got a time machine? Shouldn't have procrastinated.");
-    } else if (sleep + nonAllotted > 24) {
+    } else if (Number(sleep) + Number(nonAllotted) > 24) {
         error("It seems you don't have enough time in your day to go through with these projects. Maybe be less ambitious.");
+    } else if (Number(projects) <= 0) {
+        error("You've gotta be bored, right?");
     } else {
         const deadlineHours = (Math.round(((new Date(deadline).getTime() + 86400000 /*11:59pm*/ + 21600000 /*CST*/) - Date.now()) / 3600000));
         const deadlineDays = Math.floor(deadlineHours / 24) + 1;
@@ -26,6 +30,8 @@ function calculate() {
         }
     }
 }
+
+button.addEventListener("click", calculate);
 
 function error(response) {
     document.getElementById("response").style.color = "red";

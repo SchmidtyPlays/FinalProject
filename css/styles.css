@@ -14,7 +14,7 @@ nav {
   background-color: rgb(255, 2, 255);
   padding-top: 10px;
   padding-bottom: 10px;
-  font-size: large;
+  font-size: 1rem;
   border-radius: 10px 10px 0 0;
 }
 
@@ -89,11 +89,11 @@ h1 {
 }
 
 div p {
-  font-size: 18px;
+  font-size: 1rem;
 }
 
 strong {
-  font-size: 20px;
+  font-size: 1.1rem;
 }
 
 footer {
@@ -117,7 +117,8 @@ input {
 
 button {
     float: right;
-    font-size: 24px;
+    font-size: 1.65rem;
+    font-family: 'W95FA', serif;
     padding: 10px 32px;
     border: 2px solid rgb(255, 2, 255);
     border-radius: 5px;
